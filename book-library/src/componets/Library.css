@@ -1,0 +1,103 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 20px;
+    color: #333;
+}
+
+.book-form {
+    width: 80%;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 15px;
+    background: white;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.book-form label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.book-form input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.book-form button {
+    display: block;
+    width: 100%;
+    margin-top: 15px;
+    padding: 8px 12px;
+    background-color: #007bff;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+
+.book-form button:hover {
+    background-color: #0056b3;
+}
+
+.book-search {
+    width: 80%;
+    max-width: 500px;
+    margin: 10px auto;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.book-search select,
+.book-search input {
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.trainer-list {
+    width: 80%;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.book-card {
+    background: white;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.book-card p {
+    margin: 4px 0;
+}
+
+.book-card button {
+    margin-right: 8px;
+    padding: 5px 10px;
+    background-color: #28a745;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.book-card button:last-child {
+    background-color: #dc3545;
+}
+
+.book-card button:hover {
+    opacity: 0.9;
+}
